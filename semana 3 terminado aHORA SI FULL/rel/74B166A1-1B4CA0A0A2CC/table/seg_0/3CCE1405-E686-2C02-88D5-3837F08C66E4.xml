@@ -1,0 +1,99 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3CCE1405-E686-2C02-88D5-3837F08C66E4" name="CONTRATO">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>1B914C43-1B0C-5433-0251-184F52897D2C</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_contrato" id="92EE9E12-EDCD-7ACC-F5D9-D00E8627BEC3">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>EB45A040-E46D-00D1-C447-53F9235885E3</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_inicio" id="6F6B2D45-1CA4-2695-4937-9F7EDD169E7A">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>2DC21B84-2642-9BB5-93A6-0B0B31ACEB7D</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_termino" id="E3D26DAA-5584-21F8-9B65-AD4C3387CEEF">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>16CD5644-E7F4-6D8B-619C-49C145435A5B</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="estado" id="B6E2C8FF-9122-ABC1-C788-372635892B77">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>9891C356-2547-C602-BDAF-5F67F4D8450A</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="APODERADO_rut" id="82615293-5DDB-E7A3-F441-B4476C2A3A06">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>7E8301DB-CE13-2E4D-9E8D-E0F14F0DF5DB</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="89FF83B7-3CC5-E53C-EFEB-901334295935" referredColumn="EF03E613-D625-FD5F-FD22-46604053B794"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2E1F779A-483F-2988-7095-714ABD53629D" name="CONTRATO_PK">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>5B6D4C44-8D44-76C1-1592-12561D38972D</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="92EE9E12-EDCD-7ACC-F5D9-D00E8627BEC3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FCB6E8F9-0167-AEAA-CF83-39662763A00C" name="CONTRATO_APODERADO_FK">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>7962CC23-867D-7BDB-A85E-4F5160455932</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="82615293-5DDB-E7A3-F441-B4476C2A3A06"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,143 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2FDF7206-5BA5-8682-51EE-74B51BE95F0C" name="PERSONAL">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>025708F7-7AB7-F151-4030-67C115420358</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut" id="F84466A1-FBB3-4349-5FE0-48E3E0EC375F">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>8807DBD9-DBFE-A29B-C305-5F2379A97E50</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7370CDC2-E63B-B4CC-B183-4210C8C2F1B9" referredColumn="1000D7FE-3F4B-AF31-6AA5-18553BD2BB64"/>
+</associations>
+</Column>
+<Column name="fecha_de_ingreso" id="8430ED81-C13D-7685-426E-D2727F2BBD91">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>BECB8ACA-C4CE-C541-655C-D725CA2C19BB</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RESIDENCIA_codigo_residencia" id="FAAD620E-F168-CD04-1246-50EA59CD71BE">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>576CAF66-9C4A-AEC5-45E0-E60902DA209D</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="430C38A9-C082-00E2-23BA-61B30C084830" referredColumn="A0FD6704-7DFC-47F7-BB3E-6FB08A2DFF37"/>
+</associations>
+</Column>
+<Column name="especialidad" id="D1B4C28F-FDB3-61E6-31AE-A01A7EA87191">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>A2DA23EA-5E52-4EAA-FB96-17E7EAD58CA7</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>70 CHAR</dataTypeSize>
+<ownDataTypeParameters>70 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PERSONAL_rut" id="E07F7E86-8B39-A80A-AF81-279FBDF2F10B">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>4E88CB25-E5D2-5EE3-DC7F-1C51F94D7F66</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A90D7CA6-7871-D11C-6AC6-931C5050B2F5" referredColumn="F84466A1-FBB3-4349-5FE0-48E3E0EC375F"/>
+</associations>
+</Column>
+<Column name="funcion" id="B390B456-5E83-2DC8-5C24-30AFA645ED9B">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>B694F33A-A134-E854-E39F-C7EF557997BB</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6D807D9B-8078-A861-4F68-CC013C7327ED" name="PERSONAL_PK">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>F1617050-93FA-FFBB-3CD0-88B0BF40297E</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F84466A1-FBB3-4349-5FE0-48E3E0EC375F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F9A0830E-19D3-E0C9-5F66-2FBDCB0B662A" name="PERSONAL_PERSONA_FK">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>305BE271-F1E1-B2B4-074C-4A0975072614</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F84466A1-FBB3-4349-5FE0-48E3E0EC375F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2840CC18-B37D-CA2A-AD04-A0160FE12461" name="PERSONAL_PERSONAL_FK">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>CFF9BA18-4E20-5D3A-6EB3-51F316F1D1AE</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E07F7E86-8B39-A80A-AF81-279FBDF2F10B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C4254017-A000-3107-5C43-9831D22A71EB" name="PERSONAL_RESIDENCIA_FK">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>5B881203-B63D-7410-7100-3D0AE492701F</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FAAD620E-F168-CD04-1246-50EA59CD71BE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

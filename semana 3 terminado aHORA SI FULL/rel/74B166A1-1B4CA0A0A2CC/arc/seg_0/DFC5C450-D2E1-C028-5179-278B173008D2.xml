@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKArc class="oracle.dbtools.crest.model.design.relational.FKArc" directorySegmentName="seg_0" id="DFC5C450-D2E1-C028-5179-278B173008D2" name="FKArc_1">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<ownerDesignName>terminadoooo semana 3</ownerDesignName>
+<mandatory>false</mandatory>
+<reverseArc>true</reverseArc>
+<table>59CB98DC-85E0-C177-D8F8-B2CA2E00DA0A</table>
+<fkeys>
+<fkeyID>B318E5A7-AD4B-C466-0251-4D0A9AF1AD8F</fkeyID>
+<fkeyID>7370CDC2-E63B-B4CC-B183-4210C8C2F1B9</fkeyID>
+<fkeyID>DAF6438A-02C1-4C47-9DF4-290C676D56E3</fkeyID>
+</fkeys>
+</FKArc>

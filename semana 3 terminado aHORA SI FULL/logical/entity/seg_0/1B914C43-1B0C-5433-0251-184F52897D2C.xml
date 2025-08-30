@@ -1,0 +1,86 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="1B914C43-1B0C-5433-0251-184F52897D2C" name="CONTRATO">
+<createdBy>there</createdBy>
+<createdTime>2025-08-27 00:36:50 UTC</createdTime>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<engineerTo>
+<item key="74B166A1-4BF3-BB3C-A638-1B4CA0A0A2CC" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_contrato" id="EB45A040-E46D-00D1-C447-53F9235885E3">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:00:36 UTC</createdTime>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<engineerTo>
+<item key="74B166A1-4BF3-BB3C-A638-1B4CA0A0A2CC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_inicio" id="2DC21B84-2642-9BB5-93A6-0B0B31ACEB7D">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:01:08 UTC</createdTime>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<engineerTo>
+<item key="74B166A1-4BF3-BB3C-A638-1B4CA0A0A2CC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_termino" id="16CD5644-E7F4-6D8B-619C-49C145435A5B">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:01:43 UTC</createdTime>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<engineerTo>
+<item key="74B166A1-4BF3-BB3C-A638-1B4CA0A0A2CC" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rut" id="7E8301DB-CE13-2E4D-9E8D-E0F14F0DF5DB">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:23:20 UTC</createdTime>
+<generatorID>7962CC23-867D-7BDB-A85E-4F5160455932</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<engineerTo>
+<item key="74B166A1-4BF3-BB3C-A638-1B4CA0A0A2CC" value="true"/>
+</engineerTo>
+<referedAttribute>8807DBD9-DBFE-A29B-C305-5F2379A97E50</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="5B6D4C44-8D44-76C1-1592-12561D38972D" name="CONTRATO PK">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:00:47 UTC</createdTime>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<engineerTo>
+<item key="74B166A1-4BF3-BB3C-A638-1B4CA0A0A2CC" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>EB45A040-E46D-00D1-C447-53F9235885E3</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

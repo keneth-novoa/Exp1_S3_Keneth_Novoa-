@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F0049A35-A795-AFB0-D29B-5D784091C3CE" name="RESIDENCIA">
+<createdBy>there</createdBy>
+<createdTime>2025-08-27 00:27:36 UTC</createdTime>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<engineerTo>
+<item key="74B166A1-4BF3-BB3C-A638-1B4CA0A0A2CC" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="codigo_residencia" id="A57471DF-3C25-547A-886F-7C5BFFE245CC">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 08:28:45 UTC</createdTime>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<engineerTo>
+<item key="74B166A1-4BF3-BB3C-A638-1B4CA0A0A2CC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="FC81BDA5-2E13-6944-9E86-FB25C5EE2E1C">
+<createdBy>there</createdBy>
+<createdTime>2025-08-28 00:45:01 UTC</createdTime>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<engineerTo>
+<item key="74B166A1-4BF3-BB3C-A638-1B4CA0A0A2CC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60 CHAR</dataTypeSize>
+<ownDataTypeParameters>60 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="comuna" id="40F5AAFB-19B8-D0A1-6982-5E85C7BD89D6">
+<createdBy>there</createdBy>
+<createdTime>2025-08-28 00:45:38 UTC</createdTime>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<engineerTo>
+<item key="74B166A1-4BF3-BB3C-A638-1B4CA0A0A2CC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="direccion" id="A5D0C8E8-336C-26AC-1B76-8198FA920A61">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 08:29:16 UTC</createdTime>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<engineerTo>
+<item key="74B166A1-4BF3-BB3C-A638-1B4CA0A0A2CC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80 CHAR</dataTypeSize>
+<ownDataTypeParameters>80 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="42BE6248-41EF-1BF8-F56A-FB0349F81B1A" name="RESIDENCIA PK">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 08:29:08 UTC</createdTime>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<engineerTo>
+<item key="74B166A1-4BF3-BB3C-A638-1B4CA0A0A2CC" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>A57471DF-3C25-547A-886F-7C5BFFE245CC</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

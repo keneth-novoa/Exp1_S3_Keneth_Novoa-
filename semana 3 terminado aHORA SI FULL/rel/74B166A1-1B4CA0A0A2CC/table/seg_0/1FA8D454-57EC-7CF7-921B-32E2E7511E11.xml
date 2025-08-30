@@ -1,0 +1,137 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1FA8D454-57EC-7CF7-921B-32E2E7511E11" name="HABITACION">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>514645AD-711D-AB62-127C-9F671B6B5B78</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="codigo_habitacion" id="E2670AD1-FD8F-73A7-6F9B-ABEBFDB75E64">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>0A06B9E7-9B7C-643B-542B-4CB80481BCFE</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="numero" id="DCF5AC0D-0AC6-34EC-9693-9EF1374AF579">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>5B78064C-A930-D1E6-D47B-B04FFEF30EE3</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Tipo" id="CDA9D533-F546-49FE-D632-02147B0498C1">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>C18B662B-15C0-DD47-B593-1F40DA6BD3F7</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RESIDENTE_rut" id="BB2E96F1-2844-EE92-A756-70A40007FBBE">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>83F89461-EE43-4E4D-9C6D-44B92BC6ECBF</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="ADECD643-F124-0AAC-A943-B3681EB3B561" referredColumn="DD1C4756-03EA-1D14-54C8-5DD9FADDA6A0"/>
+</associations>
+</Column>
+<Column name="RESIDENCIA_codigo_residencia" id="C977DD00-8DA3-BCA3-2F36-4B05660945C6">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>4CAAFCB6-7235-2698-0B2E-B05DFEC3484F</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B46E5020-1E9F-6E0C-0022-D102DB3203F6" referredColumn="A0FD6704-7DFC-47F7-BB3E-6FB08A2DFF37"/>
+</associations>
+</Column>
+<Column name="estado" id="B47B1813-DEB4-E3CD-F83A-C2059533FC32">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>75A4D3AC-2562-BF4B-B429-F9761BC278CC</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0609E5CC-CBDE-C5F8-4CF1-0F7DC914749F" name="HABITACION_PK">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>9369186B-6D48-2E41-980B-353CE658E2A7</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E2670AD1-FD8F-73A7-6F9B-ABEBFDB75E64"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D13083A2-B8F5-A170-0462-6C64EF0F7324" name="HABITACION__IDX">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>43AC037A-F3BA-60FA-1C9E-F07F8698951E</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="BB2E96F1-2844-EE92-A756-70A40007FBBE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="05FE16F5-0141-954C-FC95-01AC83C70EE9" name="HABITACION_RESIDENTE_FK">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>43AC037A-F3BA-60FA-1C9E-F07F8698951E</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BB2E96F1-2844-EE92-A756-70A40007FBBE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="55D8BECD-74EE-B463-9929-8EDB2C3397F3" name="HABITACION_RESIDENCIA_FK">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>FCA360AA-C37F-F9AC-3D84-50C5F853A17A</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C977DD00-8DA3-BCA3-2F36-4B05660945C6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

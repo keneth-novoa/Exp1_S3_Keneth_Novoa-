@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="D078E586-3FED-28B9-4240-0CE1FD9A43E3" containerWithKeyObject="D8C29D61-F654-E854-FC81-FBED347760D5" localFKIndex="A72A5CBB-B524-44B5-A044-DA9D488124DA" name="ANEXO_CONTRATO_FK">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>3B5F9531-A3B7-A4BF-1131-0A7BFC48A2A4</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<referredTableLongName>CONTRATO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>3CCE1405-E686-2C02-88D5-3837F08C66E4</referredTableID>
+<keyObject>2E1F779A-483F-2988-7095-714ABD53629D</keyObject>
+<referredKeyID>2E1F779A-483F-2988-7095-714ABD53629D</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_contrato</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

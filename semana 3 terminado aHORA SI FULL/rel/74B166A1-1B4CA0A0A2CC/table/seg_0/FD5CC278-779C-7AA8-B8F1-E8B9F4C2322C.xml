@@ -1,0 +1,63 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="FD5CC278-779C-7AA8-B8F1-E8B9F4C2322C" name="APODERADO">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>897B8EE4-57E6-7013-B364-9FD023DF5B92</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut" id="EF03E613-D625-FD5F-FD22-46604053B794">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>8807DBD9-DBFE-A29B-C305-5F2379A97E50</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DAF6438A-02C1-4C47-9DF4-290C676D56E3" referredColumn="1000D7FE-3F4B-AF31-6AA5-18553BD2BB64"/>
+</associations>
+</Column>
+<Column name="telefono" id="CA171EF4-9625-8352-71E3-5ADDB47D8C5F">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>60F03D72-49D6-32B4-562B-9F25E7D2E674</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="161216C2-4E0D-5734-1A32-4C66A67C4E97" name="APODERADO_PK">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>F1617050-93FA-FFBB-3CD0-88B0BF40297E</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EF03E613-D625-FD5F-FD22-46604053B794"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AF489F11-4AB1-CBF4-5B39-3AD8ED364FFB" name="APODERADO_PERSONA_FK">
+<createdBy>there</createdBy>
+<createdTime>2025-08-29 09:27:15 UTC</createdTime>
+<generatorID>AFFF4764-235A-3445-CC15-997883125945</generatorID>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EF03E613-D625-FD5F-FD22-46604053B794"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

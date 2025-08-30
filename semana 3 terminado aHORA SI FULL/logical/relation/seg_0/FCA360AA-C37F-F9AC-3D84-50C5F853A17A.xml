@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="ResidenciaHabitacion" directorySegmentName="seg_0" id="FCA360AA-C37F-F9AC-3D84-50C5F853A17A">
+<createdBy>there</createdBy>
+<createdTime>2025-08-27 00:49:21 UTC</createdTime>
+<ownerDesignName>semana 3 terminado aHORA SI FULL</ownerDesignName>
+<engineerTo>
+<item key="74B166A1-4BF3-BB3C-A638-1B4CA0A0A2CC" value="true"/>
+</engineerTo>
+<sourcePk>42BE6248-41EF-1BF8-F56A-FB0349F81B1A</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>tiene</nameOnSource>
+<nameOnTarget>pertenece a</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>F0049A35-A795-AFB0-D29B-5D784091C3CE</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>514645AD-711D-AB62-127C-9F671B6B5B78</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
